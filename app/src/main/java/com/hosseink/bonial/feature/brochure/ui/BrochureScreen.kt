@@ -212,7 +212,7 @@ fun BrochureList(
 
     LazyVerticalGrid(
         columns = GridCells.Fixed(columnCount),
-        modifier = modifier,
+        modifier = modifier.testTag("BrochureGrid"),
         contentPadding = PaddingValues(16.dp),
         horizontalArrangement = Arrangement.spacedBy(16.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp)
@@ -234,6 +234,7 @@ fun BrochureList(
             BrochureItem(
                 brochure = brochure,
                 isLandscape = isLandscape,
+                modifier = Modifier.testTag("BrochureItem_${brochure.id}")
             )
         }
     }
